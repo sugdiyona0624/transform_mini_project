@@ -1,0 +1,134 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+list-style: none;
+text-decoration: none;
+}
+.header{
+    width: 100%;
+    height: 100px;
+  
+    
+}
+.header_texts{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    
+}
+.header_text{
+    font-size: 30px;
+    /* color: red; */
+}
+/* =======main start====== */
+.main{
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+}
+.boxs{
+    width: 100%;
+    height: 400px;
+}
+.box{
+  width: 400px;
+    height: 500px;
+    /* border: 8px solid black; */
+    position: relative;
+}
+.box_img{
+    width: 400px;
+    height: 350px;
+    transition: 3s;
+}
+.box_img:hover{
+    transform: scale(0,0);
+}
+.box_imgg{
+    width: 400px;
+    height: 350px;
+    transition: 3s;}
+.box_imgg:hover{
+transform: rotate(360deg);
+
+
+}
+.box_title{
+    display: flex;
+    justify-content: center;
+    padding: 10px 0;
+}
+.box_texs{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-left: 10px;
+   
+    
+}
+/* ==========main2==== */
+.main2{
+    width: 100%;
+    display: flex;
+    transform: translateY(130px);
+    /* justify-content: center; */
+    align-items: center;
+}
+img:hover{
+    transform:scale(0,0);
+
+
+}
+
+
+.main3{
+    width: 100%;
+    display: flex;
+        transform: translateY(130px);
+    /* justify-content: center; */
+    align-items: center;
+}
+.teextt{
+    transform: translateX(20px);
+}
+.titllee{
+     transform: translateX(20px);
+}
+.main4{
+
+ width: 100%;
+    display: flex;
+        transform: translateY(130px);
+    /* justify-content: center; */
+    align-items: center;
+
+
+
+}
+.footer{
+    width: 100%;
+    height: 100px;
+    display:flex;
+    background-color: black;
+     transform: translateY(130px);
+     /* border-radius: 5px; */
+     align-items: center;
+      
+     justify-content: center;
+}
+.titl{
+    color: brown;
+    text-align: center;
+    display: flex;
+   
+}
+.immg:hover{
+    transform:rotate(180deg);
+}
+.iimg:hover{
+    transform:scale(0.5);
+}
